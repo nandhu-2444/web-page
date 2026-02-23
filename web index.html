@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="form-container">
+        <form id="mainForm">
+            <div class="input-group">
+                <label for="field1">First Name</label>
+                <input type="text" id="field1" required>
+            </div>
+            <div class="input-group">
+                <label for="field2">Last Name</label>
+                <input type="text" id="field2" required>
+            </div>
+
+            <div id="extra-section" class="hidden">
+                <div class="captcha-container">
+                    <span id="captchaCode"></span>
+                </div>
+                <div class="input-group">
+                    <label for="captchaInput">Enter Captcha Above</label>
+                    <input type="text" id="captchaInput">
+                </div>
+                <div class="input-group">
+                    <label for="field3">Email Address</label>
+                    <input type="email" id="field3">
+                </div>
+            </div>
+
+            <button type="submit" id="submitBtn">Submit</button>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
